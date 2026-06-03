@@ -1,0 +1,16 @@
+{
+    "wifi_ssid": "",
+    "wifi_pass": "",
+    "device_id": "magtag",
+    "lat": 0.0,
+    "lon": 0.0,
+    "ele": 0,
+    "utc_offset": -5,
+    "sleep_interval": 300,
+    "iot_server_url": "http://your-iot-server",
+    "iot_bearer_token": "",
+    "github_user": "dbetts-dev",
+    "github_repo": "magtag",
+    "github_branch": "main",
+    "github_token": ""
+}
